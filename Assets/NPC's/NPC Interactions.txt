@@ -1,0 +1,20 @@
+Notes for self:
+Voices in aistudio.google.com
+
+Player - Neno
+NPC's - Daro
+	Brio
+
+Interactions:
+
+Wheres the nearest gun store
+----------------------------
+Player - Hey. Hey you. Where's the nearest gun store.
+NPC - Just over there. Has the big sign "Gun Store <sarcastically>". You can't miss it.
+Player - Thanks.
+
+Purchasing a ticket
+-------------------
+Player - One single train ticket.
+Conductor - <cheerfully> Enjoy your ride *Player recieves train ticket into inventory*
+Player - Thanks.
